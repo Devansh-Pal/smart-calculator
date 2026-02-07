@@ -3,7 +3,7 @@
 A modern, responsive calculator built using **Vanilla JavaScript** with a clean UI and real-world project structure.  
 This project demonstrates strong JavaScript fundamentals, event handling, and deployment workflow.
 
-🔗 **Live Demo:** https://YOUR-LINK.netlify.app  
+🔗 **Live Demo:** https://fast-calc-b32768a.netlify.app/  
 📦 **GitHub Repo:** https://github.com/Devansh-Pal/smart-calculator
 
 ---
@@ -69,4 +69,4 @@ Devansh Pal
 GitHub: https://github.com/Devansh-Pal
 
 
-live_demo: https://YOUR-LINK.netlify.app
+live_demo: https://fast-calc-b32768a.netlify.app/
