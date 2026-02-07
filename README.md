@@ -33,15 +33,16 @@ This project demonstrates strong JavaScript fundamentals, event handling, and de
 
 ## 📂 Project Structure
 
+```text
 smart-calculator/
 ├── index.html
 ├── package.json
 ├── README.md
 ├── .gitignore
 └── src/
-├── main.js
-├── app.js
-└── styles.css
+    ├── main.js
+    ├── app.js
+    └── styles.css
 
 
 ---
